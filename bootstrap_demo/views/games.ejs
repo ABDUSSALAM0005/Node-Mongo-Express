@@ -1,0 +1,10 @@
+<%- include('partials/head')%>
+ <%-include('partials/navbar')%>
+     <h1>All the Cats</h1>
+     <ul>
+     <% for(let game of games) { %>
+          <li><%= game%> </li>
+     <% } %>
+     </ul> 
+</body>
+</html>

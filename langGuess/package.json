@@ -1,0 +1,15 @@
+{
+  "name": "language",
+  "version": "1.0.0",
+  "description": "paste language words or sentence to see what language it is",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Abdussalam",
+  "license": "ISC",
+  "dependencies": {
+    "franc": "^6.2.0",
+    "langs": "^2.0.0"
+  }
+}
